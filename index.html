@@ -2,12 +2,35 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Mi primera página con Git GUI</title>
+    <title>Mi primera página con Git</title>
     <link rel="stylesheet" href="style.css">
+    <script>
+        // Función que se ejecuta al presionar el botón
+        function mostrarMensaje() {
+            alert("¡Hola! Has presionado el botón.");
+        }
+
+        // Función que muestra lo escrito en el cuadro de texto
+        function mostrarTexto() {
+            let texto = document.getElementById("entrada").value;
+            document.getElementById("resultado").innerText = "Escribiste: " + texto;
+        }
+    </script>
 </head>
 <body>
     <h1>Hola Git GUI</h1>
     <p>Este es un ejemplo de proyecto controlado con Git.</p>
-    <button>Presióname</button>
+
+    <!-- Cuadro de texto -->
+    <input type="text" id="entrada" placeholder="Escribe algo aquí">
+
+    <!-- Botón que muestra mensaje -->
+    <button onclick="mostrarMensaje()">Presióname</button>
+
+    <!-- Botón que muestra lo escrito en el cuadro de texto -->
+    <button onclick="mostrarTexto()">Mostrar texto</button>
+
+    <!-- Etiqueta donde se mostrará el resultado -->
+    <p id="resultado"></p>
 </body>
 </html>
